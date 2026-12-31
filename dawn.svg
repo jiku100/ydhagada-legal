@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1">
+  <stop stop-color="#485689"/><stop offset=".27" stop-color="#968aca"/><stop offset=".48" stop-color="#efafaa"/><stop offset=".63" stop-color="#ffd490"/><stop offset=".85" stop-color="#9590b9"/><stop offset="1" stop-color="#40496f"/>
+ </linearGradient>
+ <radialGradient id="warm">
+  <stop stop-color="#fff2ba"/><stop offset=".4" stop-color="#ffba75" stop-opacity=".62"/><stop offset="1" stop-color="#ff9e81" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="water" x2="0" y2="1">
+  <stop stop-color="#ffdcaa"/><stop offset=".24" stop-color="#e1a8b4"/><stop offset=".74" stop-color="#737cac"/><stop offset="1" stop-color="#364d79"/>
+ </linearGradient>
+ <linearGradient id="ridge" x2=".15" y2="1"><stop stop-color="#574f88"/><stop offset="1" stop-color="#af8295"/></linearGradient>
+ <linearGradient id="cliff" x2="0" y2="1"><stop stop-color="#283456"/><stop offset="1" stop-color="#546293"/></linearGradient>
+ <linearGradient id="valley" x2="0" y2="1"><stop stop-color="#243154"/><stop offset="1" stop-color="#0f192e"/></linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="pine" d="M0 0l-3 14 2-1-5 12 3-1-6 13 4-2-7 13 5-2-7 13 6-2-8 14 14-3v8h4v-8l14 3-8-14 6 2-7-14 5 3-7-13 4 2-6-13 3 1-5-12 2 1Z"/>
+ <g id="grove"><use href="#pine" transform="translate(0 30) scale(.75)"/><use href="#pine" x="16" y="10"/><use href="#pine" transform="translate(31 38) scale(.7)"/><use href="#pine" transform="translate(53 -20) scale(1.4)"/><use href="#pine" x="74" y="12"/><use href="#pine" transform="translate(91 30) scale(.74)"/><use href="#pine" x="108" y="3"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h1400v900H0z"/>
+<ellipse fill="url(#warm)" cx="1044" cy="492" rx="510" ry="460"/>
+<g fill="#fff" opacity=".65">
+ <circle cx="156" cy="70" r="1.6"/><circle cx="128" cy="184" r="1.4"/><circle cx="345" cy="93" r="1.2"/><circle cx="262" cy="251" r="1.5"/><circle cx="995" cy="88" r="1.3"/><circle cx="1176" cy="210" r="1.6"/><circle cx="1279" cy="84" r="1.8"/><circle cx="1321" cy="174" r="1.2"/>
+</g>
+<g fill="#ffd9cd" opacity=".35">
+ <path d="M0 245q64-8 143 0l205 23-175-9 70 10L0 251ZM1400 288l-181 39-198 22 125-19-44 1 298-57ZM248 339l205 27-166-11-134-24ZM1400 132l-211 56 211-39Z"/>
+</g>
+<circle cx="1044" cy="438" r="45" fill="#fff5cd"/>
+<path fill="#c58292" d="M0 386l86 32 94 58 133-51 37 6 76-24 100 92 401 9 44-21 73 36 69-32 22 5 123-93 142 82v124H0Z"/>
+<path fill="url(#ridge)" d="M0 368l57 26 48 9 94 68 94 39 65 5 273 48 334-2 73-34 65-15 60-44 23-4 99-77 23-3 92-41v290H0Z"/>
+<path fill="url(#water)" d="M0 583h1400v317H0z"/>
+<path fill="#ffe2ac" opacity=".7" d="M1011 590h78l-67 4 22 3-53 4 111 5-70 5 44 4-96 4 85 7-55 7 104 6-160 7 105 5-42 8h67l-96 8 10-26 17-19Z"/>
+<path fill="url(#cliff)" d="M0 394l92 80 73 36 134 34 70 36 105 17-474 15ZM1400 397l-79 17-54 40-51 24-81 80-53 22-95 14 413 7Z"/>
+<path fill="#303c65" d="M0 466l77 56 51 20 62 49 47 23 169 23-406 4ZM1400 469l-115 46-123 81-80 15 318 20Z"/>
+<path fill="#465682" opacity=".5" d="M0 651l372 2-177 25-195 68ZM1400 640h-246l99 34 147 55Z"/>
+<path fill="#263159" d="M0 540l134 70 70 62 160 64-364 10ZM1400 522l-56 44-75 25-87 53-122 31 340 19Z"/>
+<path fill="url(#valley)" d="M0 615q102 78 194 110t243 116l676-20 287-229v308H0Z"/>
+<g fill="#151f39">
+ <use href="#grove" transform="translate(0 522) scale(2)"/><use href="#grove" transform="translate(118 632) scale(1.45)"/><use href="#grove" x="236" y="690"/><use href="#grove" x="343" y="740"/>
+ <use href="#grove" transform="translate(1410 475) scale(-2.4 2.4)"/><use href="#grove" transform="translate(1253 601) scale(-1.5 1.5)"/><use href="#grove" transform="translate(1104 678) scale(-1.2 1.2)"/>
+ <path d="M1400 620l-189 52-130 46-160 61-275 73H0v48h1400Z"/>
+</g>
+<path d="M0 0h1400v900H0z" opacity=".09" filter="url(#grain)" style="mix-blend-mode:soft-light"/>
+</svg>
